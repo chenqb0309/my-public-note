@@ -83,3 +83,11 @@ connection.on("OrderStatusChanged", async (orderId) => {
 ## 十、對外表述
 
 > 在成熟的 DDD 架構下，因為 Domain Event 與 EventBus 本來就存在，SignalR 作為前端即時通知層，通常是低摩擦且自然的延伸，而不是額外負擔。
+
+---
+
+## 相關連結
+
+* [[SignalR 推播機制、事件驅動架構與 Blazor 演進]] — 推播機制原理、Delegate/Invoke 對映、完整實作與 Blazor 架構對比
+
+> 補充：本篇「五、正確落地模式」示範的是「僅發訊號 → 前端重撈 API」策略；另一種同樣合法的策略是「後端直接帶資料推播」。兩者取捨見上列實作篇。
